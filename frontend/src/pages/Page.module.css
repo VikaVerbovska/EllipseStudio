@@ -1,0 +1,39 @@
+.page   { display: flex; flex-direction: column; gap: 24px; }
+.center { display: flex; align-items: center; justify-content: center; min-height: 40vh; }
+
+.page_header { }
+.title { font-size: 30px; margin-bottom: 4px; padding-left: 20px; }
+.sub   { color: var(--text3); font-size: 14px; }
+
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.grid3 { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.grid4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+
+.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+
+.card_title { 
+  font-size: 16px; 
+  font-family: 'Playfair Display', serif; 
+  margin-bottom: 14px; 
+  padding-left: 15px; 
+  padding-top: -10px; 
+  color: var(--text);
+}
+
+.list_row {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 8px 0; border-bottom: 1px solid var(--dark4); font-size: 14px;
+}
+.list_row:last-child { border-bottom: none; }
+
+.muted { color: var(--text3); font-size: 13px; }
+
+.days_row { display: flex; gap: 8px; flex-wrap: wrap; }
+.day_btn {
+  padding: 7px 18px; border-radius: 999px; border: none; font-size: 14px;
+  font-weight: 500; cursor: pointer; transition: var(--transition);
+  background: var(--dark3); color: var(--text2);
+}
+.day_btn_active { background: var(--brand); color: #0f0f0f; }
+
+.tag_row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }

@@ -1,0 +1,80 @@
+/* ── Reset & Base ───────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --brand:        #ffd1dc;
+  --brand-dark:   #ffc0cb;
+  --brand-light:  #ff80ab;
+  --brand-dim:    rgba(255, 45, 117, 0.15);
+
+  --dark:   #0a0a0a;
+  --dark2:  #141414;
+  --dark3:  #1f1f1f;
+  
+  --text:   #ffffff;
+  --text2:  #e0e0e0;
+  --text3:  #888888;
+  --white-border: #ffffff;
+
+  --success: #00ff95;
+  --danger:  #ff4d4d;
+  --info:    #00d9ff;
+  --warning: #ffb800;
+
+  --radius:    12px;
+  --radius-sm:  8px;
+  
+  --shadow: 0 0 15px rgba(255, 45, 117, 0.1);
+  --transition: .2s ease;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--dark);
+  color: var(--text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  color: var(--text);
+  letter-spacing: 1px;
+}
+
+.card, [class*="card"] {
+  background: var(--dark2);
+  border: 1px solid var(--white-border) !important;
+  border-radius: var(--radius);
+  transition: var(--transition);
+}
+
+.card:hover {
+  border-color: var(--brand) !important; 
+}
+
+button, .button, [class*="btn_primary"], [class*="active"] {
+  background: var(--brand) !important;
+  color: #000000 !important; 
+  border: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+button:hover {
+  background: var(--brand-dark) !important;
+  color: #000000 !important;
+  box-shadow: 0 0 20px var(--brand-dim);
+}
+
+.highlight, b, strong {
+  color: var(--brand);
+}
+
+::-webkit-scrollbar-track  { background: var(--dark); }
+::-webkit-scrollbar-thumb  { background: var(--dark3); border-radius: 10px; border: 2px solid var(--dark); }
+::-webkit-scrollbar-thumb:hover { background: var(--brand); }
+
